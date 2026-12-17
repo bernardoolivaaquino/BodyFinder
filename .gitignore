@@ -1,0 +1,5 @@
+# build output
+dist/
+GameData/BodyFinder/Plugins/
+GameData/BodyFinder/LICENSE.txt
+*.zip
